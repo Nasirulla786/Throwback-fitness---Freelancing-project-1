@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 3%;         /* #080808 */
+    --foreground: 0 0% 100%;       /* #FFFFFF */
+    --card: 0 0% 9.4%;             /* #181818 */
+    --card-foreground: 0 0% 100%;  /* #FFFFFF */
+    --popover: 0 0% 9.4%;
+    --popover-foreground: 0 0% 100%;
+    --primary: 77 100% 50%;        /* #B6FF00 */
+    --primary-foreground: 0 0% 3%; /* #080808 */
+    --secondary: 0 0% 13.3%;       /* #222222 */
+    --secondary-foreground: 0 0% 100%;
+    --muted: 0 0% 6.7%;            /* #111111 */
+    --muted-foreground: 240 5% 65%; /* #A1A1AA */
+    --accent: 76 100% 70%;         /* #D6FF65 */
+    --accent-foreground: 0 0% 3%;
+    --destructive: 0 84% 60%;      /* #EF4444 */
+    --destructive-foreground: 0 0% 100%;
+    --border: 0 0% 16.1%;          /* #292929 */
+    --input: 0 0% 16.1%;
+    --ring: 77 100% 50%;           /* #B6FF00 */
+    --radius: 0.5rem;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    color-scheme: dark;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-[#080808] font-sans text-white antialiased selection:bg-[#B6FF00] selection:text-[#080808];
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
